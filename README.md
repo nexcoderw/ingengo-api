@@ -263,7 +263,7 @@ terminates public HTTPS and proxies to the local API. The public endpoint is
 
 | Change | What changed |
 | --- | --- |
-| Project rename | The former Budgetify API became Ingengo API across Swagger, package metadata, emails, and Shortcut instructions. Existing session and import compatibility identifiers were preserved through the rebrand. |
+| Project rename | Swagger, package metadata, emails, and Shortcut instructions use the Ingengo API name. Existing session and import compatibility identifiers were preserved through the rebrand. |
 | Payments expansion | Airtime, Personal care, Travel, Savings, and Loan repayment were added to the Send Money picker and PostgreSQL category enum through an additive migration. |
 | Mobile and Shortcut improvements | The Flutter app received a redesigned payment-message inbox, a clearer iPhone setup action, and fixes to the simulator's native signing input and local environment setup. |
 | Production cutover | The API moved to the Ingengo hostname with its own TLS certificate and a renamed deployment account, release tree, and PM2 process. GitHub deploys now target the Ingengo account and path. |
