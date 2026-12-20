@@ -42,6 +42,8 @@ describe('TransactionFeeCalculatorService', () => {
 
         expect(quote.feeAmount).toBe(20);
         expect(quote.totalAmount).toBe(amount + 20);
+        expect(quote.tariffVersion).toBe('INGENGO_EKASH_2026-09-28');
+        expect(quote.tariffSource).toBe('INGENGO_PRODUCT_RULE');
       },
     );
   });
