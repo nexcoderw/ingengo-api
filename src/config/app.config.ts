@@ -9,5 +9,5 @@ export const appConfig = registerAs('app', () => ({
   apiVersion: API_VERSION,
   frontendUrl: process.env.FRONTEND_URL ?? 'http://localhost:3001',
   mobileAppInviteUrl:
-    process.env.MOBILE_APP_INVITE_URL ?? 'budgetify://partnership/accept',
+    process.env.MOBILE_APP_INVITE_URL ?? 'ingengo://partnership/accept',
 }));

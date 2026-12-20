@@ -38,7 +38,7 @@ describe('FinancialMessageAlertService', () => {
       status: 202,
     } as Response);
     const service = new FinancialMessageAlertService(
-      config('https://alerts.example.com/budgetify'),
+      config('https://alerts.example.com/ingengo'),
     );
 
     await service.notify('pilot_alert', {
@@ -50,7 +50,7 @@ describe('FinancialMessageAlertService', () => {
       string,
       RequestInit,
     ];
-    expect(requestUrl).toBe('https://alerts.example.com/budgetify');
+    expect(requestUrl).toBe('https://alerts.example.com/ingengo');
     expect(requestOptions.method).toBe('POST');
     expect(typeof requestOptions.body).toBe('string');
     expect(requestOptions.body).not.toContain('message');
